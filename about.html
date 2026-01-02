@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | La Combinación Perfecta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-header {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('assets/hero_live_show_1767395896656.png');
+            background-size: cover;
+            background-position: center;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+
+        .value-card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    La Combinación <span style="color:white">Perfecta</span>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html">Carta</a>
+                    <a href="events.html">Eventos</a>
+                    <a href="about.html" class="active">Nosotros</a>
+                    <a href="contact.html">Reservas</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="about-header">
+        <div class="container">
+            <h1 class="hero-title">Nuestra Historia</h1>
+            <p class="hero-subtitle">Pasión por la cultura latina en el corazón de Madrid</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="text-content animate-on-scroll">
+                    <h2 class="section-title" style="text-align: left;">Más que un restaurante</h2>
+                    <p>La Combinación Perfecta nació de un sueño: traer un pedacito de Perú y Latinoamérica a Vallecas.
+                        Queríamos crear un espacio donde la gente no solo viniera a comer, sino a sentirse en casa.</p>
+                    <p>Fundado por amantes de la buena mesa y la música en vivo, nuestro local se ha convertido en el
+                        punto de encuentro para la comunidad latina en Madrid. Aquí se celebran las alegrías, se canta a
+                        pleno pulmón y se disfruta de los sabores auténticos de nuestra tierra.</p>
+                    <p>Somos esa mezcla explosiva de ají amarillo, pisco y salsa dura que te hace vibrar.</p>
+                </div>
+                <div class="image-content animate-on-scroll">
+                    <img src="assets/peruvian_ceviche_1767395909070.png" alt="Plato peruano"
+                        style="border-radius: 12px; box-shadow: var(--shadow-card);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--color-bg-card);">
+        <div class="container">
+            <h2 class="section-title">Nuestros Pilares</h2>
+            <div class="grid-2" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Sabor Auténtico</h3>
+                    <p style="color: var(--color-text-muted);">Respetamos las recetas tradicionales peruanas y
+                        utilizamos ingredientes frescos para garantizar la calidad.</p>
+                </div>
+
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon"><i class="fas fa-music"></i></div>
+                    <h3>Fiesta Latina</h3>
+                    <p style="color: var(--color-text-muted);">La música es nuestro ADN. Promovemos el talento de
+                        artistas latinos y creamos el mejor ambiente de fiesta.</p>
+                </div>
+
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Comunidad</h3>
+                    <p style="color: var(--color-text-muted);">Somos una familia. Nos esforzamos por dar un trato
+                        cercano y hacer que cada cliente se sienta especial.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>La Combinación Perfecta</h4>
+                    <p>Tu casa latina en Madrid.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html">Carta</a>
+                    <a href="events.html">Eventos</a>
+                    <a href="contact.html">Reservas</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Vallecas, Madrid</p>
+                    <p><i class="fas fa-phone"></i> +34 600 000 000</p>
+                </div>
+            </div>
+            <div
+                style="text-align: center; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 2rem; color: var(--color-text-muted); font-size: 0.8rem;">
+                &copy; 2025 La Combinación Perfecta.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="sticky-cta">
+        <a href="contact.html" class="sticky-btn">Reservar Mesa</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

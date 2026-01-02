@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos y Shows | La Combinación Perfecta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .events-header {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('assets/hero_live_show_1767395896656.png');
+            background-size: cover;
+            background-position: center;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+
+        .event-card {
+            background: linear-gradient(145deg, #1a1f2e, #0f1219);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            height: 100%;
+        }
+
+        .event-image {
+            height: 200px;
+            background-color: #333;
+            background-image: url('assets/hero_live_show_1767395896656.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .event-details {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .event-date {
+            color: var(--color-primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .event-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .party-promo {
+            background: linear-gradient(to right, #b91d2c, #740a15);
+            border-radius: 12px;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-top: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .party-promo::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('assets/hero_live_show_1767395896656.png');
+            opacity: 0.1;
+            background-size: cover;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    La Combinación <span style="color:white">Perfecta</span>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html">Carta</a>
+                    <a href="events.html" class="active">Eventos</a>
+                    <a href="about.html">Nosotros</a>
+                    <a href="contact.html">Reservas</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="events-header">
+        <div class="container">
+            <h1 class="hero-title">Agenda de Fiesta</h1>
+            <p class="hero-subtitle">Música en vivo, Karaoke y Dj en directo todos los fines de semana</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Próximos Eventos</h2>
+            <div class="grid-2"
+                style="align-items: stretch; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+
+                <!-- Event 1 -->
+                <div class="event-card animate-on-scroll">
+                    <div class="event-image" style="filter: hue-rotate(20deg);"></div>
+                    <div class="event-details">
+                        <span class="event-date">Todos los Viernes - 22:00</span>
+                        <h3 class="event-title">Noche de Salsa y Timba</h3>
+                        <p style="color: var(--color-text-muted); margin-bottom: 1.5rem;">
+                            Orquesta en vivo tocando los mejores clásicos de la salsa dura y timba cubana. ¡La pista de
+                            baile te espera!
+                        </p>
+                        <a href="contact.html" class="btn btn-secondary" style="margin-top: auto;">Reservar Mesa</a>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="event-card animate-on-scroll">
+                    <div class="event-image" style="filter: hue-rotate(-20deg);"></div>
+                    <div class="event-details">
+                        <span class="event-date">Sábados - 21:00</span>
+                        <h3 class="event-title">Show Internacional & Karaoke</h3>
+                        <p style="color: var(--color-text-muted); margin-bottom: 1.5rem;">
+                            Cena con show de cantantes variados (baladas, vallenato, cumbia) y termina la noche cantando
+                            tus canciones favoritas.
+                        </p>
+                        <a href="contact.html" class="btn btn-secondary" style="margin-top: auto;">Reservar Mesa</a>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="event-card animate-on-scroll">
+                    <div class="event-image" style="filter: grayscale(0.5);"></div>
+                    <div class="event-details">
+                        <span class="event-date">Domingos - 14:00</span>
+                        <h3 class="event-title">Almuerzo Criollo Familiar</h3>
+                        <p style="color: var(--color-text-muted); margin-bottom: 1.5rem;">
+                            Lo mejor de la comida peruana con música criolla de fondo. Ambiente familiar y relajado para
+                            disfrutar el domingo.
+                        </p>
+                        <a href="contact.html" class="btn btn-secondary" style="margin-top: auto;">Reservar Mesa</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Party Promo -->
+            <div class="party-promo animate-on-scroll">
+                <div style="position: relative; z-index: 2;">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">CELEBRA TU CUMPLEAÑOS AQUÍ</h2>
+                    <p style="font-size: 1.2rem; color: #ffecec; max-width: 700px; margin: 0 auto 2rem;">
+                        ¿Buscas el lugar perfecto para tu fiesta? Te ofrecemos zonas reservadas, decoración
+                        personalizada, tarta y la mejor música para que tú y tus amigos paséis una noche inolvidable.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary" style="background: white; color: #b91d2c;">Pedir
+                        Presupuesto</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>La Combinación Perfecta</h4>
+                    <p>Donde la música y la comida se unen.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html">Carta</a>
+                    <a href="events.html">Eventos</a>
+                    <a href="contact.html">Reservas</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Vallecas, Madrid</p>
+                    <p><i class="fas fa-phone"></i> +34 600 000 000</p>
+                </div>
+            </div>
+            <div
+                style="text-align: center; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 2rem; color: var(--color-text-muted); font-size: 0.8rem;">
+                &copy; 2025 La Combinación Perfecta.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="sticky-cta">
+        <a href="contact.html" class="sticky-btn">Reservar Mesa</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

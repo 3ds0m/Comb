@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Reservas | La Combinación Perfecta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-form {
+            background: var(--color-bg-card);
+            padding: 3rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.8rem;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 6px;
+            color: white;
+            font-family: inherit;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-primary);
+        }
+
+        .contact-info-card {
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            margin-bottom: 2rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-icon {
+            font-size: 1.2rem;
+            color: var(--color-primary);
+            margin-right: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 12px;
+            border: none;
+            filter: grayscale(1) invert(1) contrast(0.8);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    La Combinación <span style="color:white">Perfecta</span>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html">Carta</a>
+                    <a href="events.html">Eventos</a>
+                    <a href="about.html">Nosotros</a>
+                    <a href="contact.html" class="active">Reservas</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div style="height: 100px;"></div> <!-- Spacer -->
+
+    <section class="section">
+        <div class="container">
+            <div class="grid-2">
+
+                <!-- Contact Info & Map -->
+                <div class="animate-on-scroll">
+                    <h2 class="section-title" style="text-align: left;">Visítanos</h2>
+                    <p style="margin-bottom: 2rem; color: var(--color-text-muted);">
+                        Estamos en pleno corazón de Vallecas. Ven a disfrutar de la mejor experiencia latina o
+                        contáctanos para organizar tu evento.
+                    </p>
+
+                    <div class="contact-info-card">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt info-icon"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; color: white;">Dirección</h4>
+                                <p style="color: var(--color-text-muted);">Calle de Sierra de Javalambre, Vallecas,
+                                    Madrid, España</p>
+                                <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: 5px;">(Cerca de
+                                    Metro Nueva Numancia)</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock info-icon"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; color: white;">Horario</h4>
+                                <p style="color: var(--color-text-muted);">Mar - Jue: 13:00 - 23:00</p>
+                                <p style="color: var(--color-text-muted);">Vie - Sáb: 13:00 - 03:00 (Show en vivo)</p>
+                                <p style="color: var(--color-text-muted);">Dom: 13:00 - 23:00</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone info-icon"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; color: white;">Contacto</h4>
+                                <p style="color: var(--color-text-muted);">+34 600 000 000</p>
+                                <p style="color: var(--color-text-muted);">reservas@lacombinacion.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder Map -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2031.905976517178!2d-3.6635835222045584!3d40.39958347895475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422616428c049b%3A0x6295c2e3995f70a7!2sNueva%20Numancia!5e0!3m2!1ses!2ses!4v1703000000000!5m2!1ses!2ses"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <!-- Reservation Form -->
+                <div class="animate-on-scroll">
+                    <form class="contact-form">
+                        <h3 style="margin-bottom: 2rem; color: var(--color-primary);">Reserva tu Mesa</h3>
+
+                        <div class="form-group">
+                            <label class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" placeholder="Tu nombre">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Teléfono / WhatsApp</label>
+                            <input type="tel" class="form-control" placeholder="+34 ...">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label class="form-label">Fecha</label>
+                                <input type="date" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Hora</label>
+                                <input type="time" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Tipo de Reserva</label>
+                            <select class="form-control">
+                                <option>Cena</option>
+                                <option>Cumpleaños</option>
+                                <option>Evento Privado</option>
+                                <option>Otros</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Mensaje / Peticiones Especiales</label>
+                            <textarea class="form-control" rows="4"
+                                placeholder="¿Alguna alergia? ¿Decoración especial?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Confirmar
+                            Reserva</button>
+                        <p
+                            style="text-align: center; color: var(--color-text-muted); font-size: 0.8rem; margin-top: 1rem;">
+                            * Nos pondremos en contacto contigo para confirmar la reserva.
+                        </p>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>La Combinación Perfecta</h4>
+                    <p>El mejor ambiente latino en Vallecas.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html">Carta</a>
+                    <a href="events.html">Eventos</a>
+                    <a href="contact.html">Reservas</a>
+                </div>
+            </div>
+            <div
+                style="text-align: center; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 2rem; color: var(--color-text-muted); font-size: 0.8rem;">
+                &copy; 2025 La Combinación Perfecta.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

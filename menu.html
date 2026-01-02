@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Carta | La Combinación Perfecta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-header {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('assets/peruvian_ceviche_1767395909070.png');
+            background-size: cover;
+            background-position: center;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+
+        .menu-category {
+            margin-bottom: 4rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .menu-item {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s;
+        }
+
+        .menu-item:hover {
+            border-color: var(--color-primary);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+            padding-bottom: 0.5rem;
+        }
+
+        .item-name {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            color: var(--color-primary);
+            font-size: 1.2rem;
+        }
+
+        .item-desc {
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--color-secondary);
+            color: white;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    La Combinación <span style="color:white">Perfecta</span>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html" class="active">Carta</a>
+                    <a href="events.html">Eventos</a>
+                    <a href="about.html">Nosotros</a>
+                    <a href="contact.html">Reservas</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="menu-header">
+        <div class="container">
+            <h1 class="hero-title" style="font-size: 3rem;">Nuestra Carta</h1>
+            <p class="hero-subtitle">Tradición Peruana · Fusión Internacional · Coctelería</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- Cocina Peruana -->
+            <div class="menu-category animate-on-scroll">
+                <h2 class="section-title">Sabores del Perú</h2>
+                <p class="section-subtitle">Lo mejor de la gastronomía peruana, preparado con autenticidad.</p>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <span class="badge">Especialidad</span>
+                        <div class="item-header">
+                            <span class="item-name">Ceviche Clásico</span>
+                        </div>
+                        <p class="item-desc">Pesca del día marinada en leche de tigre, servido con cancha, choclo y
+                            camote glaseado. Frescura explosiva.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Lomo Saltado</span>
+                        </div>
+                        <p class="item-desc">Trozos de lomo fino salteados al wok con cebolla, tomate y ají amarillo.
+                            Servido con papas fritas y arroz.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Ají de Gallina</span>
+                        </div>
+                        <p class="item-desc">Pechuga de gallina deshilachada en crema de ají amarillo, pecanas y queso.
+                            Un clásico reconfortante.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Anticuchos</span>
+                        </div>
+                        <p class="item-desc">Corazón de res marinado en ají panca y especias, asado a la parrilla. Sabor
+                            callejero auténtico.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Causa Limeña</span>
+                        </div>
+                        <p class="item-desc">Torre de papa amarilla prensada con ají y limón, rellena de pollo y palta
+                            fresca.</p>
+                    </div>
+                    <div class="menu-item">
+                        <span class="badge">Para Compartir</span>
+                        <div class="item-header">
+                            <span class="item-name">Jalea Mixta</span>
+                        </div>
+                        <p class="item-desc">Chicharrón de pescados y mariscos, servido con yucas fritas y salsa
+                            criolla. Ideal para grupos.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Internacional -->
+            <div class="menu-category animate-on-scroll">
+                <h2 class="section-title">Internacional & Piqueos</h2>
+                <p class="section-subtitle">Opciones deliciosas para todos los gustos</p>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Hamburguesa La Combinación</span>
+                        </div>
+                        <p class="item-desc">200g de carne, queso cheddar, huevo frito, plátano y salsas de la casa.
+                            Acompañada de papas.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Alitas BBQ / Picantes</span>
+                        </div>
+                        <p class="item-desc">Alitas de pollo crujientes bañadas en nuestra salsa secreta. Perfectas para
+                            acompañar una cerveza.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Tequeños de Queso</span>
+                        </div>
+                        <p class="item-desc">Masa wonton rellena de queso fresco, servidos con salsa de palta
+                            (guacamole).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coctelería -->
+            <div class="menu-category animate-on-scroll">
+                <h2 class="section-title">Coctelería de Autor</h2>
+                <p class="section-subtitle">Brinda, celebra y disfruta el show</p>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <span class="badge">Top Seller</span>
+                        <div class="item-header">
+                            <span class="item-name">Pisco Sour Caterdal</span>
+                        </div>
+                        <p class="item-desc">Nuestra versión premium del cóctel bandera. Pisco Quebranta, limón sutil,
+                            jarabe, clara y amargo de angostura.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Chilcano Clásico</span>
+                        </div>
+                        <p class="item-desc">Pisco, Ginger Ale y un toque de limón. Refrescante y ligero.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Maracuyá Sour</span>
+                        </div>
+                        <p class="item-desc">El equilibrio perfecto entre la acidez del maracuyá y la fuerza del Pisco.
+                        </p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">Mojito Cubano</span>
+                        </div>
+                        <p class="item-desc">Ron blanco, hierbabuena fresca, soda y azúcar. Un clásico que nunca falla.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="contact.html" class="btn btn-primary" style="padding: 1rem 3rem;">Reservar Mesa Ahora</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>La Combinación Perfecta</h4>
+                    <p>El mejor ambiente latino en Vallecas.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="menu.html">Carta</a>
+                    <a href="events.html">Eventos</a>
+                    <a href="contact.html">Reservas</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> C. de Sierra de Javalambre, Vallecas</p>
+                    <p><i class="fas fa-phone"></i> +34 600 000 000</p>
+                </div>
+            </div>
+            <div
+                style="text-align: center; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 2rem; color: var(--color-text-muted); font-size: 0.8rem;">
+                &copy; 2025 La Combinación Perfecta.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="sticky-cta">
+        <a href="contact.html" class="sticky-btn">Reservar Mesa</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
